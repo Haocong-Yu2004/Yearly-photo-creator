@@ -1,0 +1,7 @@
+pillow==12.2.0
+numpy==2.2.6
+opencv-python==4.8.0.76
+scipy==1.15.3
+pywebview==6.2.1
+pyinstaller==6.20.0
+pytest==8.3.4
